@@ -1,0 +1,50 @@
+# Build artifacts
+bin/
+obj/
+out/
+publish/
+
+# Distribution / packaged exe
+dist/
+*.exe
+*.pdb
+!**/wwwroot/**/*.exe
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Debug screenshots (not meant for the repo)
+/*.png
+!docs/**/*.png
+
+# NuGet
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+
+# Node (build scripts)
+node_modules/
+
+# Local secrets (none expected, but guard against accidents)
+*.secret
+*.pem
+secrets.json
+appsettings.local.json
